@@ -17,9 +17,25 @@ This project involves creating a Morse code translator using an STM32 microcontr
 * Button interrupt on press and release, catching the call back.
 * Functions to calculate weather the input was a Dit or a Dah based to HAL_GetTick.
 * Created the BitField that will contain the Dits and Dahs as binary.
-* Started working on UI in the terminal using ChatGPT.
+* Started working on UI in the terminal using ChatGPT for desgin.
 
 #### TODO:
 * Fix the double my_morse_proj/Src folder.
+* Decide on how to implement intra and inter character spaces aswell as word spaces.
 * Finish Functions:
-* Unordered sub-list.  
+  * write_dit_dah() and make it write to the bitfield
+  * calc_dit_dat() // should it handle spaces?  
+
+* After all the functionality is completly finished:
+
+  * Use A dedicated timer instead of HAL_GetTick()
+  
+
+
+
+### BONUS FEATURES:
+* A Led will turn on when pressing the button
+* A Speaker will play when pressing the button
+* An External button will be used for input
+* The binary, morse and translation will be written to a file
+* make the input of one device go to another via UART or I2C and they will translate and be able to communicate back via the same way. maybe something else that's creative. 

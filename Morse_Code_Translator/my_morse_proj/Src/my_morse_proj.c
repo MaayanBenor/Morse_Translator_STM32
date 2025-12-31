@@ -52,13 +52,7 @@ void write_dit_dah(uint8_t dit_dah){
 	//todo: write to the bitfield
 	printf("%d \r\n", dit_dah);
 }
-void print_button_press_times(uint32_t Btn_press_time, uint32_t Btn_release_time){
-	printf("Btn_press_time = %dms \r\nBtn_release_time = %dms\r\n",Btn_press_time, Btn_release_time);
 
-}
-void print_button_press_difference_time(uint32_t Btn_press_time, uint32_t Btn_release_time){
-	printf("press time = %dms\r\n\n",(Btn_release_time - Btn_press_time));
-}
 void print_welcome(){
 	printf(
 	    "\r\n"
@@ -83,3 +77,16 @@ void print_welcome(){
 
 
 }
+
+
+//Debug Functions
+
+void print_button_press_times(uint32_t Btn_press_time, uint32_t Btn_release_time){
+	printf("Btn_press_time = %dms \r\nBtn_release_time = %dms\r\n",Btn_press_time, Btn_release_time);
+
+}
+
+void print_button_press_difference_time(uint32_t Btn_press_time, uint32_t Btn_release_time){
+	printf("press time = %dms\r\n\n",(Btn_release_time - Btn_press_time));
+}
+
