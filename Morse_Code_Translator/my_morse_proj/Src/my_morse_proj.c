@@ -82,11 +82,11 @@ void print_welcome(){
 //Debug Functions
 
 void print_button_press_times(uint32_t Btn_press_time, uint32_t Btn_release_time){
-	printf("Btn_press_time = %dms \r\nBtn_release_time = %dms\r\n",Btn_press_time, Btn_release_time);
+	printf("Btn_press_time = %" PRIu32 "ms \r\nBtn_release_time = %" PRIu32 "ms\r\n",Btn_press_time, Btn_release_time);
 
 }
 
 void print_button_press_difference_time(uint32_t Btn_press_time, uint32_t Btn_release_time){
-	printf("press time = %dms\r\n\n",(Btn_release_time - Btn_press_time));
+	printf("press time = %" PRIu32 "ms\r\n\n",(Btn_release_time - Btn_press_time));
 }
 

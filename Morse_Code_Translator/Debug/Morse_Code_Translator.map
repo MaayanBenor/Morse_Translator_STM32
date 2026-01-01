@@ -153,6 +153,7 @@ Discarded input sections
  .group         0x00000000        0xc ./Core/Src/main.o
  .group         0x00000000        0xc ./Core/Src/main.o
  .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
  .text          0x00000000        0x0 ./Core/Src/main.o
  .data          0x00000000        0x0 ./Core/Src/main.o
  .bss           0x00000000        0x0 ./Core/Src/main.o
@@ -421,7 +422,6 @@ Discarded input sections
  .debug_macro   0x00000000       0x22 ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x2a ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x43 ./Core/Src/syscalls.o
- .debug_macro   0x00000000       0x34 ./Core/Src/syscalls.o
  .debug_macro   0x00000000      0x190 ./Core/Src/syscalls.o
  .debug_macro   0x00000000      0x370 ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
@@ -434,6 +434,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x185 ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x3c ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x6a ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
  .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
  .debug_macro   0x00000000      0x146 ./Core/Src/syscalls.o
@@ -3360,16 +3361,23 @@ Discarded input sections
  .group         0x00000000        0xc ./my_morse_proj/Src/Tools.o
  .group         0x00000000        0xc ./my_morse_proj/Src/Tools.o
  .group         0x00000000        0xc ./my_morse_proj/Src/Tools.o
+ .group         0x00000000        0xc ./my_morse_proj/Src/Tools.o
+ .group         0x00000000        0xc ./my_morse_proj/Src/Tools.o
  .text          0x00000000        0x0 ./my_morse_proj/Src/Tools.o
  .data          0x00000000        0x0 ./my_morse_proj/Src/Tools.o
  .bss           0x00000000        0x0 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0xad8 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x22 ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x8e ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x51 ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x5b ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x2a ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x94 ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x43 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0x103 ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x3a ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x57 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x6a ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0x1df ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000      0x460 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0x293 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x2e ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x3b ./my_morse_proj/Src/Tools.o
@@ -3382,7 +3390,6 @@ Discarded input sections
  .debug_macro   0x00000000    0x1987c ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x6d ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000     0x375e ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000      0x190 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x63 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000     0x1939 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0x6c4 ./my_morse_proj/Src/Tools.o
@@ -3408,11 +3415,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x56d ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x44 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0x14d ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x61 ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x2a ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x43 ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x34 ./my_morse_proj/Src/Tools.o
- .debug_macro   0x00000000       0x16 ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00000000       0x1c ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x3c ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000      0x370 ./my_morse_proj/Src/Tools.o
  .debug_macro   0x00000000       0x10 ./my_morse_proj/Src/Tools.o
@@ -3494,6 +3497,8 @@ Discarded input sections
  .group         0x00000000        0xc ./my_morse_proj/Src/my_morse_proj.o
  .group         0x00000000        0xc ./my_morse_proj/Src/my_morse_proj.o
  .group         0x00000000        0xc ./my_morse_proj/Src/my_morse_proj.o
+ .group         0x00000000        0xc ./my_morse_proj/Src/my_morse_proj.o
+ .group         0x00000000        0xc ./my_morse_proj/Src/my_morse_proj.o
  .text          0x00000000        0x0 ./my_morse_proj/Src/my_morse_proj.o
  .data          0x00000000        0x0 ./my_morse_proj/Src/my_morse_proj.o
  .bss           0x00000000        0x0 ./my_morse_proj/Src/my_morse_proj.o
@@ -3505,11 +3510,17 @@ Discarded input sections
                 0x00000000       0x20 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0xad8 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x22 ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x8e ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x51 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x5b ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x2a ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x94 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x43 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0x103 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x3a ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x57 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x6a ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0x1df ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x89 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000      0x460 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0x293 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x2e ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x3b ./my_morse_proj/Src/my_morse_proj.o
@@ -3522,7 +3533,7 @@ Discarded input sections
  .debug_macro   0x00000000    0x1987c ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x6d ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000     0x375e ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000      0x190 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000      0x119 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x63 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000     0x1939 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0x6c4 ./my_morse_proj/Src/my_morse_proj.o
@@ -3548,11 +3559,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x56d ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x44 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0x14d ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x61 ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x2a ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x43 ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x34 ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x00000000       0x16 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x00000000       0x1c ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x3c ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000      0x370 ./my_morse_proj/Src/my_morse_proj.o
  .debug_macro   0x00000000       0x10 ./my_morse_proj/Src/my_morse_proj.o
@@ -4180,12 +4187,12 @@ LOAD /opt/st/stm32cubeide_2.0.0/plugins/com.st.stm32cube.ide.mcu.externaltools.g
  .text.write_dit_dah
                 0x080037e0       0x20 ./my_morse_proj/Src/my_morse_proj.o
                 0x080037e0                write_dit_dah
- .text.print_button_press_difference_time
-                0x08003800       0x24 ./my_morse_proj/Src/my_morse_proj.o
-                0x08003800                print_button_press_difference_time
  .text.print_welcome
-                0x08003824       0x2c ./my_morse_proj/Src/my_morse_proj.o
-                0x08003824                print_welcome
+                0x08003800       0x2c ./my_morse_proj/Src/my_morse_proj.o
+                0x08003800                print_welcome
+ .text.print_button_press_difference_time
+                0x0800382c       0x24 ./my_morse_proj/Src/my_morse_proj.o
+                0x0800382c                print_button_press_difference_time
  .text.std      0x08003850       0x6c /opt/st/stm32cubeide_2.0.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.100.202509120712/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
  .text.stdio_exit_handler
                 0x080038bc       0x18 /opt/st/stm32cubeide_2.0.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.100.202509120712/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-findfp.o)
@@ -4331,9 +4338,9 @@ LOAD /opt/st/stm32cubeide_2.0.0/plugins/com.st.stm32cube.ide.mcu.externaltools.g
 .rodata         0x080046c4      0x444
                 0x080046c4                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x080046c4      0x3f5 ./my_morse_proj/Src/my_morse_proj.o
+ .rodata        0x080046c4      0x3f6 ./my_morse_proj/Src/my_morse_proj.o
  *(.rodata*)
- *fill*         0x08004ab9        0x3 
+ *fill*         0x08004aba        0x2 
  .rodata.AHBPrescTable
                 0x08004abc       0x10 ./Core/Src/system_stm32f7xx.o
                 0x08004abc                AHBPrescTable
@@ -4718,177 +4725,180 @@ LOAD /opt/st/stm32cubeide_2.0.0/plugins/com.st.stm32cube.ide.mcu.externaltools.g
  .debug_rnglists
                 0x00000aa4       0x37 ./my_morse_proj/Src/my_morse_proj.o
 
-.debug_macro    0x00000000    0x27af9
- .debug_macro   0x00000000      0x2d8 ./Core/Src/main.o
- .debug_macro   0x000002d8      0xad8 ./Core/Src/main.o
- .debug_macro   0x00000db0      0x293 ./Core/Src/main.o
- .debug_macro   0x00001043       0x2e ./Core/Src/main.o
- .debug_macro   0x00001071       0x3b ./Core/Src/main.o
- .debug_macro   0x000010ac       0x22 ./Core/Src/main.o
- .debug_macro   0x000010ce       0x8e ./Core/Src/main.o
- .debug_macro   0x0000115c       0x51 ./Core/Src/main.o
- .debug_macro   0x000011ad      0x103 ./Core/Src/main.o
- .debug_macro   0x000012b0       0x6a ./Core/Src/main.o
- .debug_macro   0x0000131a      0x1df ./Core/Src/main.o
- .debug_macro   0x000014f9       0x1c ./Core/Src/main.o
- .debug_macro   0x00001515       0x22 ./Core/Src/main.o
- .debug_macro   0x00001537       0xd9 ./Core/Src/main.o
- .debug_macro   0x00001610     0x12cd ./Core/Src/main.o
- .debug_macro   0x000028dd      0x11f ./Core/Src/main.o
- .debug_macro   0x000029fc       0x19 ./Core/Src/main.o
- .debug_macro   0x00002a15    0x1987c ./Core/Src/main.o
- .debug_macro   0x0001c291       0x6d ./Core/Src/main.o
- .debug_macro   0x0001c2fe     0x375e ./Core/Src/main.o
- .debug_macro   0x0001fa5c      0x190 ./Core/Src/main.o
- .debug_macro   0x0001fbec       0x63 ./Core/Src/main.o
- .debug_macro   0x0001fc4f     0x1939 ./Core/Src/main.o
- .debug_macro   0x00021588      0x6c4 ./Core/Src/main.o
- .debug_macro   0x00021c4c      0x185 ./Core/Src/main.o
- .debug_macro   0x00021dd1      0x115 ./Core/Src/main.o
- .debug_macro   0x00021ee6      0x1fd ./Core/Src/main.o
- .debug_macro   0x000220e3       0xa5 ./Core/Src/main.o
- .debug_macro   0x00022188      0x24f ./Core/Src/main.o
- .debug_macro   0x000223d7       0x41 ./Core/Src/main.o
- .debug_macro   0x00022418       0x58 ./Core/Src/main.o
- .debug_macro   0x00022470      0x236 ./Core/Src/main.o
- .debug_macro   0x000226a6      0x14e ./Core/Src/main.o
- .debug_macro   0x000227f4      0x25a ./Core/Src/main.o
- .debug_macro   0x00022a4e       0x12 ./Core/Src/main.o
- .debug_macro   0x00022a60      0x22c ./Core/Src/main.o
- .debug_macro   0x00022c8c       0x61 ./Core/Src/main.o
- .debug_macro   0x00022ced       0xa5 ./Core/Src/main.o
- .debug_macro   0x00022d92      0x12e ./Core/Src/main.o
- .debug_macro   0x00022ec0      0x108 ./Core/Src/main.o
- .debug_macro   0x00022fc8       0x35 ./Core/Src/main.o
- .debug_macro   0x00022ffd      0xa83 ./Core/Src/main.o
- .debug_macro   0x00023a80       0x59 ./Core/Src/main.o
- .debug_macro   0x00023ad9      0x56d ./Core/Src/main.o
- .debug_macro   0x00024046       0x44 ./Core/Src/main.o
- .debug_macro   0x0002408a      0x14d ./Core/Src/main.o
- .debug_macro   0x000241d7      0x142 ./Core/Src/main.o
- .debug_macro   0x00024319       0x61 ./Core/Src/main.o
- .debug_macro   0x0002437a       0x2a ./Core/Src/main.o
- .debug_macro   0x000243a4       0x43 ./Core/Src/main.o
- .debug_macro   0x000243e7       0x34 ./Core/Src/main.o
- .debug_macro   0x0002441b       0x16 ./Core/Src/main.o
- .debug_macro   0x00024431       0x3c ./Core/Src/main.o
- .debug_macro   0x0002446d      0x370 ./Core/Src/main.o
- .debug_macro   0x000247dd       0x10 ./Core/Src/main.o
- .debug_macro   0x000247ed       0x16 ./Core/Src/main.o
- .debug_macro   0x00024803       0x4a ./Core/Src/main.o
- .debug_macro   0x0002484d       0x34 ./Core/Src/main.o
- .debug_macro   0x00024881       0x10 ./Core/Src/main.o
- .debug_macro   0x00024891       0x58 ./Core/Src/main.o
- .debug_macro   0x000248e9       0x8e ./Core/Src/main.o
- .debug_macro   0x00024977       0x1c ./Core/Src/main.o
- .debug_macro   0x00024993      0x185 ./Core/Src/main.o
- .debug_macro   0x00024b18       0x16 ./Core/Src/main.o
- .debug_macro   0x00024b2e       0x16 ./Core/Src/main.o
- .debug_macro   0x00024b44      0x146 ./Core/Src/main.o
- .debug_macro   0x00024c8a       0x3a ./Core/Src/main.o
- .debug_macro   0x00024cc4      0x1f1 ./Core/Src/stm32f7xx_hal_msp.o
- .debug_macro   0x00024eb5      0x1fb ./Core/Src/stm32f7xx_it.o
- .debug_macro   0x000250b0      0x274 ./Core/Src/syscalls.o
- .debug_macro   0x00025324       0x5b ./Core/Src/syscalls.o
- .debug_macro   0x0002537f       0x94 ./Core/Src/syscalls.o
- .debug_macro   0x00025413       0x57 ./Core/Src/syscalls.o
- .debug_macro   0x0002546a       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x0002547a       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x0002548a       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x0002549a       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x000254aa       0x1c ./Core/Src/syscalls.o
- .debug_macro   0x000254c6       0x52 ./Core/Src/syscalls.o
- .debug_macro   0x00025518       0x22 ./Core/Src/syscalls.o
- .debug_macro   0x0002553a       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x0002554a       0x52 ./Core/Src/syscalls.o
- .debug_macro   0x0002559c       0xcf ./Core/Src/syscalls.o
- .debug_macro   0x0002566b       0x1c ./Core/Src/syscalls.o
- .debug_macro   0x00025687       0x3d ./Core/Src/syscalls.o
- .debug_macro   0x000256c4       0x35 ./Core/Src/syscalls.o
- .debug_macro   0x000256f9      0x12c ./Core/Src/syscalls.o
- .debug_macro   0x00025825       0x16 ./Core/Src/syscalls.o
- .debug_macro   0x0002583b       0x16 ./Core/Src/syscalls.o
- .debug_macro   0x00025851       0x29 ./Core/Src/syscalls.o
- .debug_macro   0x0002587a       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x0002588a      0x242 ./Core/Src/syscalls.o
- .debug_macro   0x00025acc       0x1c ./Core/Src/syscalls.o
- .debug_macro   0x00025ae8       0x10 ./Core/Src/syscalls.o
- .debug_macro   0x00025af8      0x18a ./Core/Src/syscalls.o
- .debug_macro   0x00025c82       0x16 ./Core/Src/syscalls.o
- .debug_macro   0x00025c98       0xce ./Core/Src/syscalls.o
- .debug_macro   0x00025d66      0x116 ./Core/Src/sysmem.o
- .debug_macro   0x00025e7c      0x23c ./Core/Src/sysmem.o
- .debug_macro   0x000260b8      0x1e2 ./Core/Src/system_stm32f7xx.o
- .debug_macro   0x0002629a      0x206 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.o
- .debug_macro   0x000264a0      0x1e2 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.o
- .debug_macro   0x00026682      0x1e8 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.o
- .debug_macro   0x0002686a      0x200 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.o
- .debug_macro   0x00026a6a      0x206 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.o
- .debug_macro   0x00026c70      0x1e2 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.o
- .debug_macro   0x00026e52      0x1e3 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.o
- .debug_macro   0x00027035      0x1e2 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.o
- .debug_macro   0x00027217      0x1ff ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.o
- .debug_macro   0x00027416      0x2c9 ./my_morse_proj/Src/Tools.o
- .debug_macro   0x000276df      0x2d2 ./my_morse_proj/Src/my_morse_proj.o
- .debug_macro   0x000279b1      0x148 ./my_morse_proj/Src/my_morse_proj.o
+.debug_macro    0x00000000    0x28167
+ .debug_macro   0x00000000      0x2f4 ./Core/Src/main.o
+ .debug_macro   0x000002f4      0xad8 ./Core/Src/main.o
+ .debug_macro   0x00000dcc      0x293 ./Core/Src/main.o
+ .debug_macro   0x0000105f       0x2e ./Core/Src/main.o
+ .debug_macro   0x0000108d       0x3b ./Core/Src/main.o
+ .debug_macro   0x000010c8       0x22 ./Core/Src/main.o
+ .debug_macro   0x000010ea       0x8e ./Core/Src/main.o
+ .debug_macro   0x00001178       0x51 ./Core/Src/main.o
+ .debug_macro   0x000011c9      0x103 ./Core/Src/main.o
+ .debug_macro   0x000012cc       0x6a ./Core/Src/main.o
+ .debug_macro   0x00001336      0x1df ./Core/Src/main.o
+ .debug_macro   0x00001515       0x1c ./Core/Src/main.o
+ .debug_macro   0x00001531       0x22 ./Core/Src/main.o
+ .debug_macro   0x00001553       0xd9 ./Core/Src/main.o
+ .debug_macro   0x0000162c     0x12cd ./Core/Src/main.o
+ .debug_macro   0x000028f9      0x11f ./Core/Src/main.o
+ .debug_macro   0x00002a18       0x19 ./Core/Src/main.o
+ .debug_macro   0x00002a31    0x1987c ./Core/Src/main.o
+ .debug_macro   0x0001c2ad       0x6d ./Core/Src/main.o
+ .debug_macro   0x0001c31a     0x375e ./Core/Src/main.o
+ .debug_macro   0x0001fa78      0x190 ./Core/Src/main.o
+ .debug_macro   0x0001fc08       0x63 ./Core/Src/main.o
+ .debug_macro   0x0001fc6b     0x1939 ./Core/Src/main.o
+ .debug_macro   0x000215a4      0x6c4 ./Core/Src/main.o
+ .debug_macro   0x00021c68      0x185 ./Core/Src/main.o
+ .debug_macro   0x00021ded      0x115 ./Core/Src/main.o
+ .debug_macro   0x00021f02      0x1fd ./Core/Src/main.o
+ .debug_macro   0x000220ff       0xa5 ./Core/Src/main.o
+ .debug_macro   0x000221a4      0x24f ./Core/Src/main.o
+ .debug_macro   0x000223f3       0x41 ./Core/Src/main.o
+ .debug_macro   0x00022434       0x58 ./Core/Src/main.o
+ .debug_macro   0x0002248c      0x236 ./Core/Src/main.o
+ .debug_macro   0x000226c2      0x14e ./Core/Src/main.o
+ .debug_macro   0x00022810      0x25a ./Core/Src/main.o
+ .debug_macro   0x00022a6a       0x12 ./Core/Src/main.o
+ .debug_macro   0x00022a7c      0x22c ./Core/Src/main.o
+ .debug_macro   0x00022ca8       0x61 ./Core/Src/main.o
+ .debug_macro   0x00022d09       0xa5 ./Core/Src/main.o
+ .debug_macro   0x00022dae      0x12e ./Core/Src/main.o
+ .debug_macro   0x00022edc      0x108 ./Core/Src/main.o
+ .debug_macro   0x00022fe4       0x35 ./Core/Src/main.o
+ .debug_macro   0x00023019      0xa83 ./Core/Src/main.o
+ .debug_macro   0x00023a9c       0x59 ./Core/Src/main.o
+ .debug_macro   0x00023af5      0x56d ./Core/Src/main.o
+ .debug_macro   0x00024062       0x44 ./Core/Src/main.o
+ .debug_macro   0x000240a6      0x14d ./Core/Src/main.o
+ .debug_macro   0x000241f3      0x142 ./Core/Src/main.o
+ .debug_macro   0x00024335       0x61 ./Core/Src/main.o
+ .debug_macro   0x00024396       0x2a ./Core/Src/main.o
+ .debug_macro   0x000243c0       0x43 ./Core/Src/main.o
+ .debug_macro   0x00024403       0x3a ./Core/Src/main.o
+ .debug_macro   0x0002443d       0x3c ./Core/Src/main.o
+ .debug_macro   0x00024479      0x460 ./Core/Src/main.o
+ .debug_macro   0x000248d9       0x1c ./Core/Src/main.o
+ .debug_macro   0x000248f5      0x370 ./Core/Src/main.o
+ .debug_macro   0x00024c65       0x10 ./Core/Src/main.o
+ .debug_macro   0x00024c75       0x16 ./Core/Src/main.o
+ .debug_macro   0x00024c8b       0x4a ./Core/Src/main.o
+ .debug_macro   0x00024cd5       0x34 ./Core/Src/main.o
+ .debug_macro   0x00024d09       0x10 ./Core/Src/main.o
+ .debug_macro   0x00024d19       0x58 ./Core/Src/main.o
+ .debug_macro   0x00024d71       0x8e ./Core/Src/main.o
+ .debug_macro   0x00024dff       0x1c ./Core/Src/main.o
+ .debug_macro   0x00024e1b      0x185 ./Core/Src/main.o
+ .debug_macro   0x00024fa0       0x16 ./Core/Src/main.o
+ .debug_macro   0x00024fb6       0x16 ./Core/Src/main.o
+ .debug_macro   0x00024fcc      0x146 ./Core/Src/main.o
+ .debug_macro   0x00025112       0x3a ./Core/Src/main.o
+ .debug_macro   0x0002514c      0x1f1 ./Core/Src/stm32f7xx_hal_msp.o
+ .debug_macro   0x0002533d      0x1fb ./Core/Src/stm32f7xx_it.o
+ .debug_macro   0x00025538      0x274 ./Core/Src/syscalls.o
+ .debug_macro   0x000257ac       0x5b ./Core/Src/syscalls.o
+ .debug_macro   0x00025807       0x94 ./Core/Src/syscalls.o
+ .debug_macro   0x0002589b       0x34 ./Core/Src/syscalls.o
+ .debug_macro   0x000258cf       0x57 ./Core/Src/syscalls.o
+ .debug_macro   0x00025926       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025936       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025946       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025956       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025966       0x1c ./Core/Src/syscalls.o
+ .debug_macro   0x00025982       0x52 ./Core/Src/syscalls.o
+ .debug_macro   0x000259d4       0x22 ./Core/Src/syscalls.o
+ .debug_macro   0x000259f6       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025a06       0x52 ./Core/Src/syscalls.o
+ .debug_macro   0x00025a58       0xcf ./Core/Src/syscalls.o
+ .debug_macro   0x00025b27       0x1c ./Core/Src/syscalls.o
+ .debug_macro   0x00025b43       0x3d ./Core/Src/syscalls.o
+ .debug_macro   0x00025b80       0x35 ./Core/Src/syscalls.o
+ .debug_macro   0x00025bb5      0x12c ./Core/Src/syscalls.o
+ .debug_macro   0x00025ce1       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00025cf7       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00025d0d       0x29 ./Core/Src/syscalls.o
+ .debug_macro   0x00025d36       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025d46      0x242 ./Core/Src/syscalls.o
+ .debug_macro   0x00025f88       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00025f98      0x18a ./Core/Src/syscalls.o
+ .debug_macro   0x00026122       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00026138       0xce ./Core/Src/syscalls.o
+ .debug_macro   0x00026206      0x116 ./Core/Src/sysmem.o
+ .debug_macro   0x0002631c      0x23c ./Core/Src/sysmem.o
+ .debug_macro   0x00026558      0x1e2 ./Core/Src/system_stm32f7xx.o
+ .debug_macro   0x0002673a      0x206 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.o
+ .debug_macro   0x00026940      0x1e2 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.o
+ .debug_macro   0x00026b22      0x1e8 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.o
+ .debug_macro   0x00026d0a      0x200 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.o
+ .debug_macro   0x00026f0a      0x206 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.o
+ .debug_macro   0x00027110      0x1e2 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.o
+ .debug_macro   0x000272f2      0x1e3 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.o
+ .debug_macro   0x000274d5      0x1e2 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.o
+ .debug_macro   0x000276b7      0x1ff ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.o
+ .debug_macro   0x000278b6      0x2df ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00027b95       0x89 ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00027c1e      0x119 ./my_morse_proj/Src/Tools.o
+ .debug_macro   0x00027d37      0x2e8 ./my_morse_proj/Src/my_morse_proj.o
+ .debug_macro   0x0002801f      0x148 ./my_morse_proj/Src/my_morse_proj.o
 
-.debug_line     0x00000000    0x10855
- .debug_line    0x00000000      0xa1b ./Core/Src/main.o
- .debug_line    0x00000a1b      0x758 ./Core/Src/stm32f7xx_hal_msp.o
- .debug_line    0x00001173      0x799 ./Core/Src/stm32f7xx_it.o
- .debug_line    0x0000190c      0x7e6 ./Core/Src/syscalls.o
- .debug_line    0x000020f2      0x4c2 ./Core/Src/sysmem.o
- .debug_line    0x000025b4      0x72e ./Core/Src/system_stm32f7xx.o
- .debug_line    0x00002ce2       0x7a ./Core/Startup/startup_stm32f756zgtx.o
- .debug_line    0x00002d5c      0x9e1 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.o
- .debug_line    0x0000373d      0xc61 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.o
- .debug_line    0x0000439e      0xb3b ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.o
- .debug_line    0x00004ed9      0x8e1 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.o
- .debug_line    0x000057ba      0xed6 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.o
- .debug_line    0x00006690      0xe12 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.o
- .debug_line    0x000074a2     0x3c7c ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.o
- .debug_line    0x0000b11e     0x1a0f ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.o
- .debug_line    0x0000cb2d     0x2c1c ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.o
- .debug_line    0x0000f749      0x817 ./my_morse_proj/Src/Tools.o
- .debug_line    0x0000ff60      0x8f5 ./my_morse_proj/Src/my_morse_proj.o
+.debug_line     0x00000000    0x108a8
+ .debug_line    0x00000000      0xa36 ./Core/Src/main.o
+ .debug_line    0x00000a36      0x758 ./Core/Src/stm32f7xx_hal_msp.o
+ .debug_line    0x0000118e      0x799 ./Core/Src/stm32f7xx_it.o
+ .debug_line    0x00001927      0x7e6 ./Core/Src/syscalls.o
+ .debug_line    0x0000210d      0x4c2 ./Core/Src/sysmem.o
+ .debug_line    0x000025cf      0x72e ./Core/Src/system_stm32f7xx.o
+ .debug_line    0x00002cfd       0x7a ./Core/Startup/startup_stm32f756zgtx.o
+ .debug_line    0x00002d77      0x9e1 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.o
+ .debug_line    0x00003758      0xc61 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.o
+ .debug_line    0x000043b9      0xb3b ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.o
+ .debug_line    0x00004ef4      0x8e1 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.o
+ .debug_line    0x000057d5      0xed6 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.o
+ .debug_line    0x000066ab      0xe12 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.o
+ .debug_line    0x000074bd     0x3c7c ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.o
+ .debug_line    0x0000b139     0x1a0f ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.o
+ .debug_line    0x0000cb48     0x2c1c ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.o
+ .debug_line    0x0000f764      0x832 ./my_morse_proj/Src/Tools.o
+ .debug_line    0x0000ff96      0x912 ./my_morse_proj/Src/my_morse_proj.o
 
-.debug_str      0x00000000    0xf4818
- .debug_str     0x00000000    0xf4818 ./Core/Src/main.o
-                              0xefdd4 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Core/Src/stm32f7xx_hal_msp.o
+.debug_str      0x00000000    0xf5851
+ .debug_str     0x00000000    0xf5851 ./Core/Src/main.o
+                              0xf0e2d (size before relaxing)
+ .debug_str     0x000f5851        0x0 ./Core/Src/stm32f7xx_hal_msp.o
                               0xec4fb (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Core/Src/stm32f7xx_it.o
+ .debug_str     0x000f5851        0x0 ./Core/Src/stm32f7xx_it.o
                               0xeb8e2 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Core/Src/syscalls.o
+ .debug_str     0x000f5851        0x0 ./Core/Src/syscalls.o
                                0x99ec (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Core/Src/sysmem.o
+ .debug_str     0x000f5851        0x0 ./Core/Src/sysmem.o
                                0x778a (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Core/Src/system_stm32f7xx.o
+ .debug_str     0x000f5851        0x0 ./Core/Src/system_stm32f7xx.o
                               0xeb002 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Core/Startup/startup_stm32f756zgtx.o
+ .debug_str     0x000f5851        0x0 ./Core/Startup/startup_stm32f756zgtx.o
                                  0x8a (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.o
                               0xeb97a (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.o
                               0xeb997 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.o
                               0xeb0c0 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.o
                               0xeb2a3 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.o
                               0xeb364 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.o
                               0xeb29c (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.o
                               0xec325 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.o
                               0xebb6b (size before relaxing)
- .debug_str     0x000f4818        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.o
+ .debug_str     0x000f5851        0x0 ./Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.o
                               0xebcb1 (size before relaxing)
- .debug_str     0x000f4818        0x0 ./my_morse_proj/Src/Tools.o
-                              0xeeaac (size before relaxing)
- .debug_str     0x000f4818        0x0 ./my_morse_proj/Src/my_morse_proj.o
-                              0xeec63 (size before relaxing)
+ .debug_str     0x000f5851        0x0 ./my_morse_proj/Src/Tools.o
+                              0xefb05 (size before relaxing)
+ .debug_str     0x000f5851        0x0 ./my_morse_proj/Src/my_morse_proj.o
+                              0xefcbc (size before relaxing)
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/main.o

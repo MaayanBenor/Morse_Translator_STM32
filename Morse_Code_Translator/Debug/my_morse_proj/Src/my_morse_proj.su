@@ -2,6 +2,6 @@
 ../my_morse_proj/Src/my_morse_proj.c:25:6:HAL_GPIO_EXTI_Callback	16	static
 ../my_morse_proj/Src/my_morse_proj.c:43:9:dit_dah_calc	16	static
 ../my_morse_proj/Src/my_morse_proj.c:51:6:write_dit_dah	16	static
-../my_morse_proj/Src/my_morse_proj.c:55:6:print_button_press_times	16	static
-../my_morse_proj/Src/my_morse_proj.c:59:6:print_button_press_difference_time	16	static
-../my_morse_proj/Src/my_morse_proj.c:62:6:print_welcome	16	static
+../my_morse_proj/Src/my_morse_proj.c:56:6:print_welcome	16	static
+../my_morse_proj/Src/my_morse_proj.c:84:6:print_button_press_times	16	static
+../my_morse_proj/Src/my_morse_proj.c:89:6:print_button_press_difference_time	16	static

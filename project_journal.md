@@ -29,6 +29,7 @@ This project involves creating a Morse code translator using an STM32 microcontr
 * After all the functionality is completly finished:
 
   * Use A dedicated timer instead of HAL_GetTick()
+* Find a way to use VSCode for instead of the IDE
   
 
 
@@ -39,3 +40,11 @@ This project involves creating a Morse code translator using an STM32 microcontr
 * An External button will be used for input
 * The binary, morse and translation will be written to a file
 * make the input of one device go to another via UART or I2C and they will translate and be able to communicate back via the same way. maybe something else that's creative. 
+
+### 1/1/26 Day 3: 
+#### Goals: 
+* Start The TODO list from Day 2
+
+#### What's Completed:
+* Started using inttypes.h macros for printf.
+* Tried to use VScode instead of cubeIDE but decided against it for now. 

@@ -1,6 +1,6 @@
 #ifndef INC_MY_MORSE_PROJ_H_
 #define INC_MY_MORSE_PROJ_H_
-#include <stdint.h>
+#include <inttypes.h>
 #include "stm32f7xx_hal.h"
 #include <stdio.h>
 
