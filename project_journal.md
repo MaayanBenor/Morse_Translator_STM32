@@ -14,7 +14,7 @@ This project involves creating a Morse code translator using an STM32 microcontr
 #### What's Completed:
 * Created a separate folder for my .h and .c files
 * Created my own main with and endless while loop so my code seemlesly injects into the stm32 infrastructure.
-* Button interrupt on press and release, catching int the call back.
+* Button interrupt on press and release, catching in the call back.
   * Saving press time, release time, and turning on a Btn_event flag.  
   That way calculations happen in the while loop and not in the callback.
 * Functions to calculate weather the input was a Dit or a Dah based to HAL_GetTick.
@@ -74,4 +74,27 @@ This project involves creating a Morse code translator using an STM32 microcontr
 * finish the print & write functions using bitwise operations: 
   * writing with bit shift and mask.
 * Figure out the logic of dit_dat_calc and wether it should calc spaces and make space_calc redundent.
+
+
+### 15/1/26 Day 5: 
+#### Goals: 
+* Continue with the TODO list from Day 4
+
+
+#### What's Completed:
+* finish the print & write functions using bitwise operations: 
+  * writing with bit shift and mask.
+
+
+
+#### TODO: 
+* Test the timing and accuracy of the print and write functions, maybe write a whole word and only then print it? 
+Right now it just feels bad.
+* Fix bug: the first time there is a press there is an automatic print of ?. This is happening because I check when the button is pressed if the last press happend enough time ago to count as a WORD_SPACE and then it prints. 
+* Const correctness, in everything including functions. 
+* When to use & in functions.
+* Function notation (comments explaining what they do).
+* Optimize if statements, specifically for the most common occournce first if that is the best thing to do.
+* Figure out the logic of dit_dat_calc and wether it should calc spaces and make space_calc redundent.
+
 
